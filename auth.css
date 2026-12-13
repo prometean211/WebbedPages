@@ -1,0 +1,232 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Merriweather:wght@700;900&display=swap');
+
+:root {
+  --tn-cyan: #0098d1;
+  --tn-cyan-dark: #0077a8;
+  --tn-cyan-soft: #e6f6fc;
+  --tn-navy: #0f2942;
+  --tn-red-accent: #d9251d;
+  --tn-bg: #f4f6f8;
+  --tn-surface: #ffffff;
+  --tn-border: #dfe4ea;
+  --tn-text: #1e293b;
+  --tn-muted: #64748b;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body.bg-light {
+  background-color: var(--tn-bg) !important;
+  color: var(--tn-text);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  border-top: 4px solid var(--tn-cyan);
+}
+
+/* Top Editorial Navbar */
+.navbar {
+  background-color: var(--tn-surface) !important;
+  border-bottom: 2px solid var(--tn-cyan) !important;
+  box-shadow: 0 2px 8px rgba(15, 41, 66, 0.06);
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
+}
+
+.navbar-brand {
+  font-family: 'Merriweather', Georgia, serif;
+  font-weight: 900 !important;
+  font-size: 1.45rem;
+  letter-spacing: -0.02em;
+  color: var(--tn-cyan) !important;
+  text-transform: uppercase;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.navbar-brand::before {
+  content: "";
+  display: inline-block;
+  width: 10px;
+  height: 22px;
+  background: linear-gradient(180deg, var(--tn-cyan) 0%, var(--tn-navy) 100%);
+  border-radius: 2px;
+}
+
+.navbar .btn-outline-secondary {
+  border-color: var(--tn-border);
+  color: var(--tn-navy);
+  font-weight: 600;
+  font-size: 0.82rem;
+  border-radius: 4px;
+  transition: all 0.2s ease;
+}
+
+.navbar .btn-outline-secondary:hover {
+  background-color: var(--tn-cyan-soft);
+  border-color: var(--tn-cyan);
+  color: var(--tn-cyan-dark);
+}
+
+/* Main Auth Container & Card */
+main.container {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.auth-card {
+  max-width: 460px;
+  width: 100%;
+}
+
+.auth-card .card {
+  background-color: var(--tn-surface);
+  border: 1px solid var(--tn-border) !important;
+  border-top: 4px solid var(--tn-cyan) !important;
+  border-radius: 6px;
+  box-shadow: 0 10px 28px rgba(15, 41, 66, 0.08) !important;
+  overflow: hidden;
+}
+
+.auth-card .card-body {
+  padding: 2.25rem 2rem !important;
+}
+
+/* Editorial Header inside Card */
+.auth-card h1.h4 {
+  font-family: 'Merriweather', Georgia, serif;
+  font-weight: 900 !important;
+  color: var(--tn-navy);
+  font-size: 1.4rem;
+  letter-spacing: -0.01em;
+}
+
+.auth-card .text-muted.small {
+  color: var(--tn-muted) !important;
+  font-size: 0.85rem;
+}
+
+/* Tab Switcher (Login / Register) */
+.auth-card .btn-group {
+  background-color: #eef2f6;
+  padding: 4px;
+  border-radius: 5px;
+  border: 1px solid var(--tn-border);
+}
+
+.auth-card .btn-group .btn {
+  border: none !important;
+  border-radius: 4px !important;
+  font-weight: 600;
+  font-size: 0.85rem;
+  padding: 0.5rem 0.75rem;
+  letter-spacing: 0.01em;
+  transition: all 0.2s ease;
+}
+
+.auth-card .btn-group .btn-primary,
+.auth-card .btn-group .btn.active {
+  background-color: var(--tn-cyan) !important;
+  color: #ffffff !important;
+  box-shadow: 0 2px 6px rgba(0, 152, 209, 0.3);
+}
+
+.auth-card .btn-group .btn-outline-primary {
+  background-color: transparent !important;
+  color: var(--tn-navy) !important;
+}
+
+.auth-card .btn-group .btn-outline-primary:hover {
+  color: var(--tn-cyan-dark) !important;
+  background-color: rgba(255, 255, 255, 0.65) !important;
+}
+
+/* Form Controls */
+.form-label {
+  color: var(--tn-navy);
+  font-size: 0.8rem !important;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-bottom: 0.35rem;
+}
+
+.form-control {
+  border: 1px solid #cbd5e1;
+  border-radius: 4px;
+  padding: 0.6rem 0.85rem;
+  font-size: 0.92rem;
+  color: var(--tn-text);
+  background-color: #fafbfc;
+  transition: border-color 0.18s ease, box-shadow 0.18s ease, background-color 0.18s ease;
+}
+
+.form-control:focus {
+  background-color: #ffffff;
+  border-color: var(--tn-cyan);
+  box-shadow: 0 0 0 3px rgba(0, 152, 209, 0.16);
+  outline: none;
+}
+
+.form-control::placeholder {
+  color: #94a3b8;
+  font-size: 0.88rem;
+}
+
+/* Primary Submit CTA */
+#loginForm .btn-primary,
+#registerForm .btn-primary {
+  background-color: var(--tn-cyan);
+  border-color: var(--tn-cyan);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  font-size: 0.88rem;
+  padding: 0.68rem 1rem;
+  border-radius: 4px;
+  margin-top: 0.35rem;
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+#loginForm .btn-primary:hover,
+#registerForm .btn-primary:hover {
+  background-color: var(--tn-cyan-dark);
+  border-color: var(--tn-cyan-dark);
+}
+
+#loginForm .btn-primary:active,
+#registerForm .btn-primary:active {
+  transform: translateY(1px);
+}
+
+/* Session & Alert Banners */
+#sessionStatusBanner .alert,
+#loginAlert .alert,
+#registerAlert .alert {
+  border-radius: 4px;
+  font-size: 0.86rem;
+  border-left: 4px solid var(--tn-cyan);
+}
+
+/* Drawer Menu Styling */
+dialog.drawer {
+  border: none;
+  border-left: 3px solid var(--tn-cyan);
+  box-shadow: -6px 0 24px rgba(15, 41, 66, 0.12);
+}
+
+dialog.drawer .drawer-title {
+  font-family: 'Merriweather', Georgia, serif;
+  font-weight: 700;
+  color: var(--tn-navy);
+}
+
+dialog.drawer .nav-link.active {
+  color: var(--tn-cyan) !important;
+  font-weight: 700;
+}
